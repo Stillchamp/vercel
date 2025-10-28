@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "types": ["vite/client"],
+    "lib": ["ESNext", "DOM"],
+    "strict": true
+  },
+  "include": ["src", "src/env.d.ts"]
+}
